@@ -63,13 +63,15 @@ I'm **Shubhi Gupta**, a Computer Science Engineering student at **Jaypee Institu
   <img width="75%" src="https://streak-stats.demolab.com/?user=shubhi-gupta-19&background=0B0E20&border=6D2739&ring=E6BE79&fire=E6BE79&currStreakNum=F5E8CE&sideNums=F5E8CE&currStreakLabel=E6BE79&sideLabels=BA9AD7&dates=B7A795" alt="Contribution streak"/>
 </div>
 
+
 ## ✨ The Marauder’s Map | Contribution Activity
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhi-gupta-19&bg_color=0B0E20&color=E6BE79&line=32466A&point=F5E8CE&area=true&hide_border=true" alt="Contribution activity"/>
+
+<img width="100%" src="https://ghchart.rshah.org/D4AF70/shubhi-gupta-19" alt="GitHub Contribution Calendar"/>
+
 </div>
 
----
 
 <div align="center">
 
